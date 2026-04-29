@@ -1,0 +1,11 @@
+C:\Users\manuella.clourenco\source\repos\teste02\bin\Debug\teste02.exe.config
+C:\Users\manuella.clourenco\source\repos\teste02\bin\Debug\teste02.exe
+C:\Users\manuella.clourenco\source\repos\teste02\bin\Debug\teste02.pdb
+C:\Users\manuella.clourenco\source\repos\teste02\obj\Debug\teste02.csproj.AssemblyReference.cache
+C:\Users\manuella.clourenco\source\repos\teste02\obj\Debug\teste02.Form1.resources
+C:\Users\manuella.clourenco\source\repos\teste02\obj\Debug\teste02.Properties.Resources.resources
+C:\Users\manuella.clourenco\source\repos\teste02\obj\Debug\teste02.csproj.GenerateResource.cache
+C:\Users\manuella.clourenco\source\repos\teste02\obj\Debug\teste02.csproj.CoreCompileInputs.cache
+C:\Users\manuella.clourenco\source\repos\teste02\obj\Debug\teste02.exe
+C:\Users\manuella.clourenco\source\repos\teste02\obj\Debug\teste02.pdb
+C:\Users\manuella.clourenco\source\repos\teste02\obj\Debug\teste02.exe.config
